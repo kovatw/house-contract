@@ -16,8 +16,8 @@ GitHub Pages 已從 `main` 分支根目錄啟用，並設定自訂網域 house-c
 - `prerendered/`：各路由完整渲染後的 HTML 快照
 - `robots.txt`、`sitemap.xml`、`favicon.png`
 
-頁面路由：`/`、`/contracts`、`/faq`、`/contact`
-契約分類篩選：`/contracts?category=sales-commission` 等。
+頁面路由：`/`、`/contracts/`、`/faq/`、`/contact/`、`/contracts/<商品>/`
+契約分類篩選：`/contracts/?category=sales-commission` 等。
 
 ## 本機預覽
 
